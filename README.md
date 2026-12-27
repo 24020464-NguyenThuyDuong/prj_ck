@@ -1,6 +1,6 @@
 # # Bộ vi xử lý ARM đơn chu kỳ trên ZedBoard
 
-Final project môn Thiết kế số và Vi xử lý: CPU ARM 32-bit đơn chu kỳ viết bằng VHDL,
+Project môn Thiết kế số và Vi xử lý: CPU ARM 32-bit đơn chu kỳ viết bằng VHDL,
 chạy trên ZedBoard (Zynq XC7Z020), Vivado 2024.2.
 
 ## Các file
