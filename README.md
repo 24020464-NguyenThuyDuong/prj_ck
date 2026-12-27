@@ -1,4 +1,4 @@
-# # Bộ vi xử lý ARM đơn chu kỳ trên ZedBoard
+#  Bộ vi xử lý ARM đơn chu kỳ trên ZedBoard
 
 Project môn Thiết kế số và Vi xử lý: CPU ARM 32-bit đơn chu kỳ viết bằng VHDL,
 chạy trên ZedBoard (Zynq XC7Z020), Vivado 2024.2.
@@ -12,11 +12,6 @@ chạy trên ZedBoard (Zynq XC7Z020), Vivado 2024.2.
 | Giao tiếp board | clk_gen, fpga_top (top tổng hợp) |
 | Kiểm thử | top_tb, fpga_top_tb |
 | Khác | zedboard.xdc, memfile.dat (chương trình kiểm thử, 34 lệnh) |
-
-## Chạy
-1. Tạo project Vivado cho XC7Z020-CLG484-1, thêm các file `.vhd`, `zedboard.xdc`, `memfile.dat`.
-2. Mô phỏng: đặt `top_tb` làm top, chạy `run all`, log báo `TEST PASSED`.
-3. Board: đặt `fpga_top` làm top, Generate Bitstream rồi nạp.
 
 ## Dùng trên board
 - BTNC: reset. Giữ BTNL: CPU chạy.
